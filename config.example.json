@@ -1,0 +1,20 @@
+{
+  "comment": "Example configuration file - customize these settings if needed",
+  "batch_size": 1000,
+  "rate_limit_delay": 0.5,
+  "max_results_per_query": 500,
+  "company_email_patterns": [
+    "unsubscribe",
+    "newsletter",
+    "mailing list",
+    "noreply",
+    "no-reply",
+    "notification",
+    "do not reply"
+  ],
+  "categories_to_clean": [
+    "promotions",
+    "social",
+    "updates"
+  ]
+}
